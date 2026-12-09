@@ -109,7 +109,7 @@ body {
 
 #input {
   display: flex;
-  border: 2px dashed var(--accent-color);
+  border: 0.2vw dashed var(--accent-color);
   justify-content: center;
   padding: 0.5em;
   margin: 0 0 1em 0;
