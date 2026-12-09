@@ -1,6 +1,7 @@
 const searchEngines = {
     ddg: "https://duckduckgo.com/",
     go: "https://google.com/search",
+    bs: "https://search.brave.com/search",
     yt: "https://youtube.com/results"
 };
 
